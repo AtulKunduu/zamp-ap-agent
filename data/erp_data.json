@@ -1,0 +1,104 @@
+{
+  "vendors": {
+    "VND-101": {
+      "vendor_id": "VND-101",
+      "name": "Apex Cloud Infrastructure Inc.",
+      "tax_id": "US-94-3829104",
+      "bank_account": "ACCT-8842-9910",
+      "routing_number": "021000021",
+      "email": "billing@apexcloud.example.com",
+      "status": "Active"
+    },
+    "VND-102": {
+      "vendor_id": "VND-102",
+      "name": "Summit Logistics Partners LLC",
+      "tax_id": "US-77-1920445",
+      "bank_account": "ACCT-5510-3321",
+      "routing_number": "121000358",
+      "email": "ar@summitlogistics.example.com",
+      "status": "Active"
+    },
+    "VND-103": {
+      "vendor_id": "VND-103",
+      "name": "Northstar Office Systems Corp.",
+      "tax_id": "US-62-4418200",
+      "bank_account": "ACCT-7731-4409",
+      "routing_number": "026009593",
+      "email": "accounts@northstaroffice.example.com",
+      "status": "Active"
+    }
+  },
+  "purchase_orders": {
+    "PO-2026-881": {
+      "po_number": "PO-2026-881",
+      "vendor_id": "VND-101",
+      "currency": "USD",
+      "items": [
+        {
+          "description": "GPU Compute Cluster - A100 Nodes",
+          "qty": 10,
+          "unit_price": 450.0
+        },
+        {
+          "description": "Managed Vector Storage (TB)",
+          "qty": 20,
+          "unit_price": 80.0
+        }
+      ]
+    },
+    "PO-2026-882": {
+      "po_number": "PO-2026-882",
+      "vendor_id": "VND-102",
+      "currency": "USD",
+      "items": [
+        {
+          "description": "Freight Pallet Delivery - Zone A",
+          "qty": 50,
+          "unit_price": 120.0
+        },
+        {
+          "description": "Cold-Chain Packaging Kit",
+          "qty": 50,
+          "unit_price": 20.0
+        }
+      ]
+    },
+    "PO-2026-883": {
+      "po_number": "PO-2026-883",
+      "vendor_id": "VND-103",
+      "currency": "USD",
+      "items": [
+        {
+          "description": "Ergonomic Mesh Chairs",
+          "qty": 15,
+          "unit_price": 300.0
+        }
+      ]
+    }
+  },
+  "goods_receipts": {
+    "PO-2026-881": {
+      "gr_number": "GR-2026-881",
+      "received_date": "2026-12-18",
+      "items_received": {
+        "GPU Compute Cluster - A100 Nodes": 10,
+        "Managed Vector Storage (TB)": 20
+      }
+    },
+    "PO-2026-882": {
+      "gr_number": "GR-2026-882",
+      "received_date": "2026-12-20",
+      "items_received": {
+        "Freight Pallet Delivery - Zone A": 40,
+        "Cold-Chain Packaging Kit": 50
+      }
+    },
+    "PO-2026-883": {
+      "gr_number": "GR-2026-883",
+      "received_date": "2026-12-22",
+      "items_received": {
+        "Ergonomic Mesh Chairs": 15
+      }
+    }
+  }
+}
